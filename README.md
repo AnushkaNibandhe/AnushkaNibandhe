@@ -1,30 +1,37 @@
-<div align="center">
+# Hi, I'm Anushka Nibandhe 👋
 
-<img src="assets/header.svg" alt="Anushka Nibandhe" width="100%" />
+> Information Technology Junior at Vishwakarma Institute of Technology | AI • Data • Web | Creative Technology Enthusiast | 
+> *Building things that matter*
 
-<a href="https://www.linkedin.com/in/anushka-nibandhe/"><img src="https://img.shields.io/badge/LinkedIn-C82A4C?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://leetcode.com/u/Anushka_Nibandhe/"><img src="https://img.shields.io/badge/LeetCode-E4677F?style=for-the-badge&logo=leetcode&logoColor=2B0710" alt="LeetCode" /></a>
-<a href="mailto:nibandheanushka@gmail.com"><img src="https://img.shields.io/badge/Email-FCE3E8?style=for-the-badge&logo=gmail&logoColor=2B0710" alt="Email" /></a>
+---
 
-<br><br>
-<img src="assets/about.svg" alt="About Anushka" width="100%" />
+### Tech Stack
 
-<img src="assets/t-projects.svg" alt="Projects" width="100%" />
+**Languages:**
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/-Java-007396?style=flat&logo=java&logoColor=white)
+![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 
-<a href="https://github.com/AnushkaNibandhe/quorum"><img src="assets/card1.svg" alt="Quorum" width="31%" /></a>
-<a href="https://github.com/AnushkaNibandhe/training-reporting-system"><img src="assets/card2.svg" alt="Training and Reporting System" width="31%" /></a>
-<a href="https://github.com/AnushkaNibandhe/freelancetrace"><img src="assets/card3.svg" alt="FreelanceTrace" width="31%" /></a>
+**Web & Databases:**
+![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black)
+![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white)
+![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 
-<img src="assets/t-stack.svg" alt="Stack" width="100%" />
+**Data & ML:**
+![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/-Matplotlib-11557C?style=flat&logo=python&logoColor=white)
+![Seaborn](https://img.shields.io/badge/-Seaborn-4C72B0?style=flat&logo=python&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/-scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
+![Streamlit](https://img.shields.io/badge/-Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
 
-<img src="assets/skills.svg" alt="Skills" width="100%" />
+---
 
-<img src="assets/t-stats.svg" alt="Stats" width="100%" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=AnushkaNibandhe&show_icons=true&hide_border=true&bg_color=2B0710&title_color=E4677F&text_color=FCE3E8&icon_color=C82A4C&ring_color=C82A4C&border_radius=16" alt="GitHub stats" />
-<img height="165" src="https://streak-stats.demolab.com?user=AnushkaNibandhe&hide_border=true&background=2B0710&ring=C82A4C&fire=E4677F&currStreakLabel=E4677F&currStreakNum=FCE3E8&sideLabels=F2A9B7&sideNums=FCE3E8&dates=F2A9B7&stroke=5C0F21" alt="GitHub streak" />
-
-<br><br>
-<img src="assets/footer.svg" alt="Let's build something together" width="100%" />
-
-</div>
+### Profiles
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/anushka-nibandhe/)
+[![LeetCode](https://img.shields.io/badge/-LeetCode-FFA116?style=flat&logo=leetcode&logoColor=black)](https://leetcode.com/u/Anushka_Nibandhe/)
